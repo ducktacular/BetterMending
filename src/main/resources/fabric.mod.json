@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "duck-bettermending",
+	"version": "${version}",
+	"name": "Better Mending",
+	"description": "Makes mending obtainable through enchanting tables, allows more items to be repaired, and removes anvil repair cost increase.",
+	"authors": [
+		"ducktacular"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/duck-bettermending/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.ducktacular.BetterMending"
+		],
+		"client": [
+			"com.ducktacular.client.BetterMendingClient"
+		]
+	},
+	"mixins": [
+		"duck-bettermending.mixins.json",
+		{
+			"config": "duck-bettermending.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

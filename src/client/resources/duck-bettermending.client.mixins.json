@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.ducktacular.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"BetterMendingClientMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
